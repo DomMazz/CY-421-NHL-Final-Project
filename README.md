@@ -778,9 +778,27 @@ Supporting screenshots and detailed testing evidence are maintained in the final
 
 Git and GitHub provide source control, project organization, and version tracking.
 
-Azure DevOps Boards will be used to document project requirements, implementation tasks, testing activities, and final project deliverables.
+Azure DevOps Boards provides project management and work item tracking through an Agile Kanban board.
 
-Project management evidence will be included in the final project submission.
+### Azure DevOps Project
+
+- **Project:** CY-421-NHL-Final-Project
+- **Process:** Agile
+- **Visibility:** Private
+- **Instructor Access:** Readers security group
+- **Work Item Board:** [Azure DevOps Kanban Board](https://dev.azure.com/mazzellad/CY-421-NHL-Final-Project/_boards/board/t/CY-421-NHL-Final-Project%20Team/Stories)
+
+### Work Item Tracking
+
+The project contains one Epic, two Features, and 21 User Stories covering cloud infrastructure, database persistence, API authentication, business logic, automation, monitoring, security, testing, documentation, and final delivery.
+
+Completed implementation and testing activities were documented retrospectively. Remaining documentation and submission activities are tracked through final project delivery.
+
+The Kanban board organizes work items into New, Active, Resolved, and Closed states.
+
+Instructor read-only access has been configured through the project Readers security group, following the principle of least privilege.
+
+Project management screenshots and supporting evidence are included in the final project report.
 
 ---
 
