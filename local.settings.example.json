@@ -1,0 +1,10 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "API_KEY": "YOUR_API_KEY_HERE",
+    "SQL_SERVER": "YOUR_SQL_SERVER.database.windows.net",
+    "SQL_DATABASE": "YOUR_SQL_DATABASE_NAME"
+  }
+}

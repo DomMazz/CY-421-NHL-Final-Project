@@ -1,0 +1,1565 @@
+{
+    "lenses":  [
+                   {
+                       "order":  0,
+                       "parts":  [
+                                     {
+                                         "position":  {
+                                                          "x":  0,
+                                                          "y":  0,
+                                                          "colSpan":  6,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "options",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "sharedTimeRange",
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/HubsExtension/PartType/MonitorChartPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "options":  {
+                                                                                                           "chart":  {
+                                                                                                                         "metrics":  [
+                                                                                                                                         {
+                                                                                                                                             "resourceMetadata":  {
+                                                                                                                                                                      "id":  "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/microsoft.insights/components/func-final-nhl-dm"
+                                                                                                                                                                  },
+                                                                                                                                             "name":  "requests/count",
+                                                                                                                                             "aggregationType":  7,
+                                                                                                                                             "namespace":  "microsoft.insights/components",
+                                                                                                                                             "metricVisualization":  {
+                                                                                                                                                                         "displayName":  "Server requests",
+                                                                                                                                                                         "resourceDisplayName":  "func-final-nhl-dm"
+                                                                                                                                                                     }
+                                                                                                                                         },
+                                                                                                                                         {
+                                                                                                                                             "resourceMetadata":  {
+                                                                                                                                                                      "id":  "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/microsoft.insights/components/func-final-nhl-dm"
+                                                                                                                                                                  },
+                                                                                                                                             "name":  "requests/failed",
+                                                                                                                                             "aggregationType":  7,
+                                                                                                                                             "namespace":  "microsoft.insights/components",
+                                                                                                                                             "metricVisualization":  {
+                                                                                                                                                                         "displayName":  "Failed requests",
+                                                                                                                                                                         "resourceDisplayName":  "func-final-nhl-dm"
+                                                                                                                                                                     }
+                                                                                                                                         }
+                                                                                                                                     ],
+                                                                                                                         "title":  "API Health - Requests and Failures",
+                                                                                                                         "titleKind":  2,
+                                                                                                                         "visualization":  {
+                                                                                                                                               "chartType":  2,
+                                                                                                                                               "legendVisualization":  {
+                                                                                                                                                                           "isVisible":  true,
+                                                                                                                                                                           "position":  2,
+                                                                                                                                                                           "hideHoverCard":  false,
+                                                                                                                                                                           "hideLabelNames":  true
+                                                                                                                                                                       },
+                                                                                                                                               "axisVisualization":  {
+                                                                                                                                                                         "x":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  2
+                                                                                                                                                                               },
+                                                                                                                                                                         "y":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  1
+                                                                                                                                                                               }
+                                                                                                                                                                     },
+                                                                                                                                               "disablePinning":  true
+                                                                                                                                           }
+                                                                                                                     }
+                                                                                                       }
+                                                                                       }
+                                                                       }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  6,
+                                                          "y":  0,
+                                                          "colSpan":  6,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "resourceTypeMode",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ComponentId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Scope",
+                                                                             "value":  {
+                                                                                           "resourceIds":  [
+                                                                                                               "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/microsoft.insights/components/func-final-nhl-dm"
+                                                                                                           ]
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartId",
+                                                                             "value":  "e302e374-e780-4ab1-8cec-d83a58397110",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Version",
+                                                                             "value":  "2.0",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "TimeRange",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DashboardId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DraftRequestParameters",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Query",
+                                                                             "value":  "requests\n| where timestamp \u003e ago(7d)\n| summarize\n    AverageLatencyMs = round(avg(duration), 2),\n    P95LatencyMs = round(percentile(duration, 95), 2)\n    by bin(timestamp, 1h)\n| order by timestamp asc\n| render timechart\n",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ControlType",
+                                                                             "value":  "FrameControlChart",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "SpecificChart",
+                                                                             "value":  "Line",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartTitle",
+                                                                             "value":  "Log Analytics",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartSubTitle",
+                                                                             "value":  "func-final-nhl-dm",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Dimensions",
+                                                                             "value":  {
+                                                                                           "xAxis":  {
+                                                                                                         "name":  "timestamp",
+                                                                                                         "type":  "datetime"
+                                                                                                     },
+                                                                                           "yAxis":  [
+                                                                                                         {
+                                                                                                             "name":  "AverageLatencyMs",
+                                                                                                             "type":  "real"
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "name":  "P95LatencyMs",
+                                                                                                             "type":  "real"
+                                                                                                         }
+                                                                                                     ],
+                                                                                           "splitBy":  [
+
+                                                                                                       ],
+                                                                                           "aggregation":  "Sum"
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "LegendOptions",
+                                                                             "value":  {
+                                                                                           "isEnabled":  true,
+                                                                                           "position":  "Bottom"
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "IsQueryContainTimeRange",
+                                                                             "value":  true,
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/Microsoft_OperationsManagementSuite_Workspace/PartType/LogsDashboardPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "PartTitle":  "API Performance - Average and P95 Latency"
+                                                                                       }
+                                                                       }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  12,
+                                                          "y":  0,
+                                                          "colSpan":  6,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "resourceTypeMode",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ComponentId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Scope",
+                                                                             "value":  {
+                                                                                           "resourceIds":  [
+                                                                                                               "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/microsoft.insights/components/func-final-nhl-dm"
+                                                                                                           ]
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartId",
+                                                                             "value":  "46f7df1b-970a-4b5a-b409-d956a9d31909",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Version",
+                                                                             "value":  "2.0",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "TimeRange",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DashboardId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DraftRequestParameters",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Query",
+                                                                             "value":  "requests\n| where timestamp \u003e ago(7d)\n| summarize RequestCount = count() by resultCode\n| order by RequestCount desc\n| render piechart\n",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ControlType",
+                                                                             "value":  "FrameControlChart",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "SpecificChart",
+                                                                             "value":  "Pie",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartTitle",
+                                                                             "value":  "Log Analytics",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartSubTitle",
+                                                                             "value":  "func-final-nhl-dm",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Dimensions",
+                                                                             "value":  {
+                                                                                           "xAxis":  {
+                                                                                                         "name":  "resultCode",
+                                                                                                         "type":  "string"
+                                                                                                     },
+                                                                                           "yAxis":  [
+                                                                                                         {
+                                                                                                             "name":  "RequestCount",
+                                                                                                             "type":  "long"
+                                                                                                         }
+                                                                                                     ],
+                                                                                           "splitBy":  [
+
+                                                                                                       ],
+                                                                                           "aggregation":  "Sum"
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "LegendOptions",
+                                                                             "value":  {
+                                                                                           "isEnabled":  true,
+                                                                                           "position":  "Bottom"
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "IsQueryContainTimeRange",
+                                                                             "value":  true,
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/Microsoft_OperationsManagementSuite_Workspace/PartType/LogsDashboardPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "PartTitle":  "API Health - HTTP Status Code Distribution"
+                                                                                       }
+                                                                       }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  0,
+                                                          "y":  4,
+                                                          "colSpan":  6,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "resourceTypeMode",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ComponentId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Scope",
+                                                                             "value":  {
+                                                                                           "resourceIds":  [
+                                                                                                               "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/microsoft.insights/components/func-final-nhl-dm"
+                                                                                                           ]
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartId",
+                                                                             "value":  "89a60ccf-91d7-4c79-9698-f1cbbdfde452",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Version",
+                                                                             "value":  "2.0",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "TimeRange",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DashboardId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DraftRequestParameters",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Query",
+                                                                             "value":  "requests\n| where timestamp \u003e ago(7d)\n| summarize RequestCount = count() by name\n| order by RequestCount desc\n| render barchart\n",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ControlType",
+                                                                             "value":  "FrameControlChart",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "SpecificChart",
+                                                                             "value":  "StackedBar",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartTitle",
+                                                                             "value":  "Log Analytics",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartSubTitle",
+                                                                             "value":  "func-final-nhl-dm",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Dimensions",
+                                                                             "value":  {
+                                                                                           "xAxis":  {
+                                                                                                         "name":  "name",
+                                                                                                         "type":  "string"
+                                                                                                     },
+                                                                                           "yAxis":  [
+                                                                                                         {
+                                                                                                             "name":  "RequestCount",
+                                                                                                             "type":  "long"
+                                                                                                         }
+                                                                                                     ],
+                                                                                           "splitBy":  [
+
+                                                                                                       ],
+                                                                                           "aggregation":  "Sum"
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "LegendOptions",
+                                                                             "value":  {
+                                                                                           "isEnabled":  true,
+                                                                                           "position":  "Bottom"
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "IsQueryContainTimeRange",
+                                                                             "value":  true,
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/Microsoft_OperationsManagementSuite_Workspace/PartType/LogsDashboardPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "PartTitle":  "API Usage - Requests by Endpoint"
+                                                                                       }
+                                                                       }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  6,
+                                                          "y":  4,
+                                                          "colSpan":  8,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "resourceTypeMode",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ComponentId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Scope",
+                                                                             "value":  {
+                                                                                           "resourceIds":  [
+                                                                                                               "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/microsoft.insights/components/func-final-nhl-dm"
+                                                                                                           ]
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartId",
+                                                                             "value":  "8d027989-89ac-4576-90dd-13f87e483a8b",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Version",
+                                                                             "value":  "2.0",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "TimeRange",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DashboardId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DraftRequestParameters",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Query",
+                                                                             "value":  "requests\n| where timestamp \u003e ago(7d)\n| extend StatusCode = toint(resultCode)\n| summarize\n    TotalRequests = count(),\n    SuccessfulRequests = countif(StatusCode between (200 .. 299)),\n    UnsuccessfulRequests = countif(StatusCode !between (200 .. 299))\n| extend SuccessRate = round(\n    100.0 * SuccessfulRequests / TotalRequests, 2)\n| project TotalRequests, SuccessfulRequests,\n    UnsuccessfulRequests, SuccessRate\n",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ControlType",
+                                                                             "value":  "AnalyticsGrid",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "SpecificChart",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartTitle",
+                                                                             "value":  "Log Analytics",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartSubTitle",
+                                                                             "value":  "func-final-nhl-dm",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Dimensions",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "LegendOptions",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "IsQueryContainTimeRange",
+                                                                             "value":  true,
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/Microsoft_OperationsManagementSuite_Workspace/PartType/LogsDashboardPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "PartTitle":  "API Health - HTTP Success Rate"
+                                                                                       }
+                                                                       }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  14,
+                                                          "y":  4,
+                                                          "colSpan":  10,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "resourceTypeMode",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ComponentId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Scope",
+                                                                             "value":  {
+                                                                                           "resourceIds":  [
+                                                                                                               "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/microsoft.insights/components/func-final-nhl-dm"
+                                                                                                           ]
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartId",
+                                                                             "value":  "69222db1-22ad-4120-aa8b-fbddbbd81d04",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Version",
+                                                                             "value":  "2.0",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "TimeRange",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DashboardId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DraftRequestParameters",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Query",
+                                                                             "value":  "customEvents\n| where timestamp \u003e ago(7d)\n| where name == \"ValidationTriggered\"\n| extend\n    ValidationStatus = tostring(customDimensions.validationStatus),\n    UpdatedRecords = toint(customDimensions.updatedCount),\n    GoalThreshold = toint(customDimensions.goalThreshold)\n| project\n    Timestamp = timestamp,\n    Status = ValidationStatus,\n    UpdatedRecords,\n    GoalThreshold,\n    OperationID = operation_Id\n| order by Timestamp desc\n",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ControlType",
+                                                                             "value":  "AnalyticsGrid",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "SpecificChart",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartTitle",
+                                                                             "value":  "Log Analytics",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartSubTitle",
+                                                                             "value":  "func-final-nhl-dm",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Dimensions",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "LegendOptions",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "IsQueryContainTimeRange",
+                                                                             "value":  true,
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/Microsoft_OperationsManagementSuite_Workspace/PartType/LogsDashboardPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "PartTitle":  "Business Analytics - NHL Batch Validation History"
+                                                                                       }
+                                                                       }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  0,
+                                                          "y":  8,
+                                                          "colSpan":  6,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "options",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "sharedTimeRange",
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/HubsExtension/PartType/MonitorChartPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "options":  {
+                                                                                                           "chart":  {
+                                                                                                                         "metrics":  [
+                                                                                                                                         {
+                                                                                                                                             "resourceMetadata":  {
+                                                                                                                                                                      "id":  "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/Microsoft.Sql/servers/sql-final-nhl-dm/databases/sqldb-final-nhl-dm"
+                                                                                                                                                                  },
+                                                                                                                                             "name":  "cpu_percent",
+                                                                                                                                             "aggregationType":  4,
+                                                                                                                                             "namespace":  "microsoft.sql/servers/databases",
+                                                                                                                                             "metricVisualization":  {
+                                                                                                                                                                         "displayName":  "CPU percentage",
+                                                                                                                                                                         "resourceDisplayName":  "sqldb-final-nhl-dm"
+                                                                                                                                                                     }
+                                                                                                                                         }
+                                                                                                                                     ],
+                                                                                                                         "title":  "Azure SQL - Database Utilization",
+                                                                                                                         "titleKind":  2,
+                                                                                                                         "visualization":  {
+                                                                                                                                               "chartType":  2,
+                                                                                                                                               "legendVisualization":  {
+                                                                                                                                                                           "isVisible":  true,
+                                                                                                                                                                           "position":  2,
+                                                                                                                                                                           "hideHoverCard":  false,
+                                                                                                                                                                           "hideLabelNames":  true
+                                                                                                                                                                       },
+                                                                                                                                               "axisVisualization":  {
+                                                                                                                                                                         "x":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  2
+                                                                                                                                                                               },
+                                                                                                                                                                         "y":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  1
+                                                                                                                                                                               }
+                                                                                                                                                                     },
+                                                                                                                                               "disablePinning":  true
+                                                                                                                                           }
+                                                                                                                     }
+                                                                                                       }
+                                                                                       }
+                                                                       }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  6,
+                                                          "y":  8,
+                                                          "colSpan":  6,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "options",
+                                                                             "value":  {
+                                                                                           "chart":  {
+                                                                                                         "metrics":  [
+                                                                                                                         {
+                                                                                                                             "resourceMetadata":  {
+                                                                                                                                                      "id":  "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/Microsoft.Sql/servers/sql-final-nhl-dm/databases/sqldb-final-nhl-dm"
+                                                                                                                                                  },
+                                                                                                                             "name":  "storage",
+                                                                                                                             "aggregationType":  4,
+                                                                                                                             "namespace":  "microsoft.sql/servers/databases",
+                                                                                                                             "metricVisualization":  {
+                                                                                                                                                         "displayName":  "Data space used"
+                                                                                                                                                     }
+                                                                                                                         }
+                                                                                                                     ],
+                                                                                                         "title":  "Avg Data space used for sqldb-final-nhl-dm",
+                                                                                                         "titleKind":  1,
+                                                                                                         "visualization":  {
+                                                                                                                               "chartType":  2,
+                                                                                                                               "legendVisualization":  {
+                                                                                                                                                           "isVisible":  true,
+                                                                                                                                                           "position":  2,
+                                                                                                                                                           "hideHoverCard":  false,
+                                                                                                                                                           "hideLabelNames":  true
+                                                                                                                                                       },
+                                                                                                                               "axisVisualization":  {
+                                                                                                                                                         "x":  {
+                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                   "axisType":  2
+                                                                                                                                                               },
+                                                                                                                                                         "y":  {
+                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                   "axisType":  1
+                                                                                                                                                               }
+                                                                                                                                                     }
+                                                                                                                           },
+                                                                                                         "timespan":  {
+                                                                                                                          "relative":  {
+                                                                                                                                           "duration":  604800000
+                                                                                                                                       },
+                                                                                                                          "showUTCTime":  false,
+                                                                                                                          "grain":  1
+                                                                                                                      }
+                                                                                                     }
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "sharedTimeRange",
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/HubsExtension/PartType/MonitorChartPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "options":  {
+                                                                                                           "chart":  {
+                                                                                                                         "metrics":  [
+                                                                                                                                         {
+                                                                                                                                             "resourceMetadata":  {
+                                                                                                                                                                      "id":  "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/Microsoft.Sql/servers/sql-final-nhl-dm/databases/sqldb-final-nhl-dm"
+                                                                                                                                                                  },
+                                                                                                                                             "name":  "storage",
+                                                                                                                                             "aggregationType":  4,
+                                                                                                                                             "namespace":  "microsoft.sql/servers/databases",
+                                                                                                                                             "metricVisualization":  {
+                                                                                                                                                                         "displayName":  "Data space used"
+                                                                                                                                                                     }
+                                                                                                                                         }
+                                                                                                                                     ],
+                                                                                                                         "title":  "Azure SQL - Data Storage Utilization",
+                                                                                                                         "titleKind":  2,
+                                                                                                                         "visualization":  {
+                                                                                                                                               "chartType":  2,
+                                                                                                                                               "legendVisualization":  {
+                                                                                                                                                                           "isVisible":  true,
+                                                                                                                                                                           "position":  2,
+                                                                                                                                                                           "hideHoverCard":  false,
+                                                                                                                                                                           "hideLabelNames":  true
+                                                                                                                                                                       },
+                                                                                                                                               "axisVisualization":  {
+                                                                                                                                                                         "x":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  2
+                                                                                                                                                                               },
+                                                                                                                                                                         "y":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  1
+                                                                                                                                                                               }
+                                                                                                                                                                     },
+                                                                                                                                               "disablePinning":  true
+                                                                                                                                           }
+                                                                                                                     }
+                                                                                                       }
+                                                                                       }
+                                                                       }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  0,
+                                                          "y":  12,
+                                                          "colSpan":  12,
+                                                          "rowSpan":  2
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "resourceTypeMode",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ComponentId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Scope",
+                                                                             "value":  {
+                                                                                           "resourceIds":  [
+                                                                                                               "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/microsoft.insights/components/func-final-nhl-dm"
+                                                                                                           ]
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartId",
+                                                                             "value":  "c91ef96c-4179-4268-9a15-5a1b2f080bdb",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Version",
+                                                                             "value":  "2.0",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "TimeRange",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DashboardId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DraftRequestParameters",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Query",
+                                                                             "value":  "dependencies\n| where timestamp \u003e ago(7d)\n| where type =~ \"SQL\"\n| summarize\n    TotalCalls = count(),\n    SuccessfulCalls = countif(success == true),\n    FailedCalls = countif(success == false),\n    AvgDurationMs = round(avg(duration), 2),\n    P95DurationMs = round(percentile(duration, 95), 2)\n    by name\n| order by TotalCalls desc\n",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ControlType",
+                                                                             "value":  "AnalyticsGrid",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "SpecificChart",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartTitle",
+                                                                             "value":  "Log Analytics",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartSubTitle",
+                                                                             "value":  "func-final-nhl-dm",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Dimensions",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "LegendOptions",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "IsQueryContainTimeRange",
+                                                                             "value":  true,
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/Microsoft_OperationsManagementSuite_Workspace/PartType/LogsDashboardPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "Query":  "dependencies\n| where timestamp \u003e ago(7d)\n| where type =~ \"SQL\"\n| summarize\n    TotalCalls = count(),\n    SuccessfulCalls = countif(success == true),\n    FailedCalls = countif(success == false),\n    AvgDurationMs = round(avg(duration), 2),\n    P95DurationMs = round(percentile(duration, 95), 2)\n    by name\n| order by TotalCalls desc\n\n",
+                                                                                           "PartTitle":  "Azure SQL - Dependency Performance"
+                                                                                       }
+                                                                       }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  0,
+                                                          "y":  14,
+                                                          "colSpan":  6,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "options",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "sharedTimeRange",
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/HubsExtension/PartType/MonitorChartPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "options":  {
+                                                                                                           "chart":  {
+                                                                                                                         "metrics":  [
+                                                                                                                                         {
+                                                                                                                                             "resourceMetadata":  {
+                                                                                                                                                                      "id":  "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/Microsoft.KeyVault/vaults/kv-final-nhl-dm"
+                                                                                                                                                                  },
+                                                                                                                                             "name":  "ServiceApiResult",
+                                                                                                                                             "aggregationType":  1,
+                                                                                                                                             "namespace":  "microsoft.keyvault/vaults",
+                                                                                                                                             "metricVisualization":  {
+                                                                                                                                                                         "displayName":  "Total Service Api Results",
+                                                                                                                                                                         "resourceDisplayName":  "kv-final-nhl-dm"
+                                                                                                                                                                     }
+                                                                                                                                         }
+                                                                                                                                     ],
+                                                                                                                         "title":  "Key Vault - Security and Access",
+                                                                                                                         "titleKind":  2,
+                                                                                                                         "visualization":  {
+                                                                                                                                               "chartType":  2,
+                                                                                                                                               "legendVisualization":  {
+                                                                                                                                                                           "isVisible":  true,
+                                                                                                                                                                           "position":  2,
+                                                                                                                                                                           "hideHoverCard":  false,
+                                                                                                                                                                           "hideLabelNames":  true
+                                                                                                                                                                       },
+                                                                                                                                               "axisVisualization":  {
+                                                                                                                                                                         "x":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  2
+                                                                                                                                                                               },
+                                                                                                                                                                         "y":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  1
+                                                                                                                                                                               }
+                                                                                                                                                                     },
+                                                                                                                                               "disablePinning":  true
+                                                                                                                                           }
+                                                                                                                     }
+                                                                                                       }
+                                                                                       }
+                                                                       }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  6,
+                                                          "y":  14,
+                                                          "colSpan":  6,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "resourceTypeMode",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ComponentId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Scope",
+                                                                             "value":  {
+                                                                                           "resourceIds":  [
+                                                                                                               "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/microsoft.insights/components/func-final-nhl-dm"
+                                                                                                           ]
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartId",
+                                                                             "value":  "6e0c8ac9-cae6-44f7-80fb-cfeef989f502",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Version",
+                                                                             "value":  "2.0",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "TimeRange",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DashboardId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DraftRequestParameters",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Query",
+                                                                             "value":  "requests\n| where timestamp \u003e ago(7d)\n| where resultCode == \"401\"\n| summarize UnauthorizedRequests = count() by name\n| order by UnauthorizedRequests desc\n| render barchart\n",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ControlType",
+                                                                             "value":  "FrameControlChart",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "SpecificChart",
+                                                                             "value":  "StackedBar",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartTitle",
+                                                                             "value":  "Log Analytics",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartSubTitle",
+                                                                             "value":  "func-final-nhl-dm",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Dimensions",
+                                                                             "value":  {
+                                                                                           "xAxis":  {
+                                                                                                         "name":  "name",
+                                                                                                         "type":  "string"
+                                                                                                     },
+                                                                                           "yAxis":  [
+                                                                                                         {
+                                                                                                             "name":  "UnauthorizedRequests",
+                                                                                                             "type":  "long"
+                                                                                                         }
+                                                                                                     ],
+                                                                                           "splitBy":  [
+
+                                                                                                       ],
+                                                                                           "aggregation":  "Sum"
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "LegendOptions",
+                                                                             "value":  {
+                                                                                           "isEnabled":  true,
+                                                                                           "position":  "Bottom"
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "IsQueryContainTimeRange",
+                                                                             "value":  true,
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/Microsoft_OperationsManagementSuite_Workspace/PartType/LogsDashboardPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "PartTitle":  "Security - Unauthorized API Requests"
+                                                                                       }
+                                                                       }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  12,
+                                                          "y":  14,
+                                                          "colSpan":  6,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "options",
+                                                                             "value":  {
+                                                                                           "chart":  {
+                                                                                                         "metrics":  [
+                                                                                                                         {
+                                                                                                                             "resourceMetadata":  {
+                                                                                                                                                      "id":  "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/Microsoft.KeyVault/vaults/kv-final-nhl-dm"
+                                                                                                                                                  },
+                                                                                                                             "name":  "ServiceApiResult",
+                                                                                                                             "aggregationType":  1,
+                                                                                                                             "namespace":  "microsoft.keyvault/vaults",
+                                                                                                                             "metricVisualization":  {
+                                                                                                                                                         "displayName":  "Total Service Api Results"
+                                                                                                                                                     }
+                                                                                                                         }
+                                                                                                                     ],
+                                                                                                         "title":  "Sum Total Service Api Results for kv-final-nhl-dm where Status Code Class = \u00274xx\u0027",
+                                                                                                         "titleKind":  1,
+                                                                                                         "visualization":  {
+                                                                                                                               "chartType":  2,
+                                                                                                                               "legendVisualization":  {
+                                                                                                                                                           "isVisible":  true,
+                                                                                                                                                           "position":  2,
+                                                                                                                                                           "hideHoverCard":  false,
+                                                                                                                                                           "hideLabelNames":  true
+                                                                                                                                                       },
+                                                                                                                               "axisVisualization":  {
+                                                                                                                                                         "x":  {
+                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                   "axisType":  2
+                                                                                                                                                               },
+                                                                                                                                                         "y":  {
+                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                   "axisType":  1
+                                                                                                                                                               }
+                                                                                                                                                     }
+                                                                                                                           },
+                                                                                                         "filterCollection":  {
+                                                                                                                                  "filters":  [
+                                                                                                                                                  {
+                                                                                                                                                      "key":  "StatusCodeClass",
+                                                                                                                                                      "operator":  0,
+                                                                                                                                                      "values":  [
+                                                                                                                                                                     "4xx"
+                                                                                                                                                                 ]
+                                                                                                                                                  }
+                                                                                                                                              ]
+                                                                                                                              },
+                                                                                                         "timespan":  {
+                                                                                                                          "relative":  {
+                                                                                                                                           "duration":  604800000
+                                                                                                                                       },
+                                                                                                                          "showUTCTime":  false,
+                                                                                                                          "grain":  1
+                                                                                                                      }
+                                                                                                     }
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "sharedTimeRange",
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/HubsExtension/PartType/MonitorChartPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "options":  {
+                                                                                                           "chart":  {
+                                                                                                                         "metrics":  [
+                                                                                                                                         {
+                                                                                                                                             "resourceMetadata":  {
+                                                                                                                                                                      "id":  "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/Microsoft.KeyVault/vaults/kv-final-nhl-dm"
+                                                                                                                                                                  },
+                                                                                                                                             "name":  "ServiceApiResult",
+                                                                                                                                             "aggregationType":  1,
+                                                                                                                                             "namespace":  "microsoft.keyvault/vaults",
+                                                                                                                                             "metricVisualization":  {
+                                                                                                                                                                         "displayName":  "Total Service Api Results"
+                                                                                                                                                                     }
+                                                                                                                                         }
+                                                                                                                                     ],
+                                                                                                                         "title":  "Security - Key Vault Client Errors (4xx)",
+                                                                                                                         "titleKind":  2,
+                                                                                                                         "visualization":  {
+                                                                                                                                               "chartType":  2,
+                                                                                                                                               "legendVisualization":  {
+                                                                                                                                                                           "isVisible":  true,
+                                                                                                                                                                           "position":  2,
+                                                                                                                                                                           "hideHoverCard":  false,
+                                                                                                                                                                           "hideLabelNames":  true
+                                                                                                                                                                       },
+                                                                                                                                               "axisVisualization":  {
+                                                                                                                                                                         "x":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  2
+                                                                                                                                                                               },
+                                                                                                                                                                         "y":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  1
+                                                                                                                                                                               }
+                                                                                                                                                                     },
+                                                                                                                                               "disablePinning":  true
+                                                                                                                                           }
+                                                                                                                     }
+                                                                                                       }
+                                                                                       }
+                                                                       },
+                                                          "filters":  {
+                                                                          "StatusCodeClass":  {
+                                                                                                  "model":  {
+                                                                                                                "operator":  "equals",
+                                                                                                                "values":  [
+                                                                                                                               "4xx"
+                                                                                                                           ]
+                                                                                                            }
+                                                                                              }
+                                                                      }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  0,
+                                                          "y":  18,
+                                                          "colSpan":  6,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "options",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "sharedTimeRange",
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/HubsExtension/PartType/MonitorChartPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "options":  {
+                                                                                                           "chart":  {
+                                                                                                                         "metrics":  [
+                                                                                                                                         {
+                                                                                                                                             "resourceMetadata":  {
+                                                                                                                                                                      "id":  "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/Microsoft.Logic/workflows/logic-final-nhl-dm"
+                                                                                                                                                                  },
+                                                                                                                                             "name":  "RunsSucceeded",
+                                                                                                                                             "aggregationType":  1,
+                                                                                                                                             "namespace":  "microsoft.logic/workflows",
+                                                                                                                                             "metricVisualization":  {
+                                                                                                                                                                         "displayName":  "Runs Succeeded",
+                                                                                                                                                                         "resourceDisplayName":  "logic-final-nhl-dm"
+                                                                                                                                                                     }
+                                                                                                                                         },
+                                                                                                                                         {
+                                                                                                                                             "resourceMetadata":  {
+                                                                                                                                                                      "id":  "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/Microsoft.Logic/workflows/logic-final-nhl-dm"
+                                                                                                                                                                  },
+                                                                                                                                             "name":  "RunsFailed",
+                                                                                                                                             "aggregationType":  1,
+                                                                                                                                             "namespace":  "microsoft.logic/workflows",
+                                                                                                                                             "metricVisualization":  {
+                                                                                                                                                                         "displayName":  "Runs Failed",
+                                                                                                                                                                         "resourceDisplayName":  "logic-final-nhl-dm"
+                                                                                                                                                                     }
+                                                                                                                                         }
+                                                                                                                                     ],
+                                                                                                                         "title":  "Logic App - Automation Outcomes",
+                                                                                                                         "titleKind":  2,
+                                                                                                                         "visualization":  {
+                                                                                                                                               "chartType":  2,
+                                                                                                                                               "legendVisualization":  {
+                                                                                                                                                                           "isVisible":  true,
+                                                                                                                                                                           "position":  2,
+                                                                                                                                                                           "hideHoverCard":  false,
+                                                                                                                                                                           "hideLabelNames":  true
+                                                                                                                                                                       },
+                                                                                                                                               "axisVisualization":  {
+                                                                                                                                                                         "x":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  2
+                                                                                                                                                                               },
+                                                                                                                                                                         "y":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  1
+                                                                                                                                                                               }
+                                                                                                                                                                     },
+                                                                                                                                               "disablePinning":  true
+                                                                                                                                           }
+                                                                                                                     }
+                                                                                                       }
+                                                                                       }
+                                                                       }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  6,
+                                                          "y":  18,
+                                                          "colSpan":  6,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "options",
+                                                                             "value":  {
+                                                                                           "chart":  {
+                                                                                                         "metrics":  [
+                                                                                                                         {
+                                                                                                                             "resourceMetadata":  {
+                                                                                                                                                      "id":  "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/Microsoft.Logic/workflows/logic-final-nhl-dm"
+                                                                                                                                                  },
+                                                                                                                             "name":  "RunLatency",
+                                                                                                                             "aggregationType":  4,
+                                                                                                                             "namespace":  "microsoft.logic/workflows",
+                                                                                                                             "metricVisualization":  {
+                                                                                                                                                         "displayName":  "Run Latency"
+                                                                                                                                                     }
+                                                                                                                         }
+                                                                                                                     ],
+                                                                                                         "title":  "Automation - Logic App Execution Duration",
+                                                                                                         "titleKind":  2,
+                                                                                                         "visualization":  {
+                                                                                                                               "chartType":  2,
+                                                                                                                               "legendVisualization":  {
+                                                                                                                                                           "isVisible":  true,
+                                                                                                                                                           "position":  2,
+                                                                                                                                                           "hideHoverCard":  false,
+                                                                                                                                                           "hideLabelNames":  true
+                                                                                                                                                       },
+                                                                                                                               "axisVisualization":  {
+                                                                                                                                                         "x":  {
+                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                   "axisType":  2
+                                                                                                                                                               },
+                                                                                                                                                         "y":  {
+                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                   "axisType":  1
+                                                                                                                                                               }
+                                                                                                                                                     }
+                                                                                                                           },
+                                                                                                         "timespan":  {
+                                                                                                                          "relative":  {
+                                                                                                                                           "duration":  604800000
+                                                                                                                                       },
+                                                                                                                          "showUTCTime":  false,
+                                                                                                                          "grain":  1
+                                                                                                                      }
+                                                                                                     }
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "sharedTimeRange",
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/HubsExtension/PartType/MonitorChartPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "options":  {
+                                                                                                           "chart":  {
+                                                                                                                         "metrics":  [
+                                                                                                                                         {
+                                                                                                                                             "resourceMetadata":  {
+                                                                                                                                                                      "id":  "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/Microsoft.Logic/workflows/logic-final-nhl-dm"
+                                                                                                                                                                  },
+                                                                                                                                             "name":  "RunLatency",
+                                                                                                                                             "aggregationType":  4,
+                                                                                                                                             "namespace":  "microsoft.logic/workflows",
+                                                                                                                                             "metricVisualization":  {
+                                                                                                                                                                         "displayName":  "Run Latency"
+                                                                                                                                                                     }
+                                                                                                                                         }
+                                                                                                                                     ],
+                                                                                                                         "title":  "Automation - Logic App Execution Duration",
+                                                                                                                         "titleKind":  2,
+                                                                                                                         "visualization":  {
+                                                                                                                                               "chartType":  2,
+                                                                                                                                               "legendVisualization":  {
+                                                                                                                                                                           "isVisible":  true,
+                                                                                                                                                                           "position":  2,
+                                                                                                                                                                           "hideHoverCard":  false,
+                                                                                                                                                                           "hideLabelNames":  true
+                                                                                                                                                                       },
+                                                                                                                                               "axisVisualization":  {
+                                                                                                                                                                         "x":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  2
+                                                                                                                                                                               },
+                                                                                                                                                                         "y":  {
+                                                                                                                                                                                   "isVisible":  true,
+                                                                                                                                                                                   "axisType":  1
+                                                                                                                                                                               }
+                                                                                                                                                                     },
+                                                                                                                                               "disablePinning":  true
+                                                                                                                                           }
+                                                                                                                     }
+                                                                                                       }
+                                                                                       }
+                                                                       },
+                                                          "filters":  {
+                                                                          "MsPortalFx_TimeRange":  {
+                                                                                                       "model":  {
+                                                                                                                     "format":  "local",
+                                                                                                                     "granularity":  "auto",
+                                                                                                                     "relative":  "10080m"
+                                                                                                                 }
+                                                                                                   }
+                                                                      }
+                                                      }
+                                     },
+                                     {
+                                         "position":  {
+                                                          "x":  12,
+                                                          "y":  18,
+                                                          "colSpan":  6,
+                                                          "rowSpan":  4
+                                                      },
+                                         "metadata":  {
+                                                          "inputs":  [
+                                                                         {
+                                                                             "name":  "resourceTypeMode",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ComponentId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Scope",
+                                                                             "value":  {
+                                                                                           "resourceIds":  [
+                                                                                                               "/subscriptions/f218b361-5350-42ac-9f56-489c0e01a961/resourceGroups/rg-final-nhl-dm/providers/microsoft.insights/components/func-final-nhl-dm"
+                                                                                                           ]
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartId",
+                                                                             "value":  "2368a099-645c-443c-96d8-2b2dc950be60",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Version",
+                                                                             "value":  "2.0",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "TimeRange",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DashboardId",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "DraftRequestParameters",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Query",
+                                                                             "value":  "customEvents\n| where timestamp \u003e ago(24h)\n| where name == \"ValidationTriggered\"\n| extend UpdatedRecords = toint(customDimensions.updatedCount)\n| extend ValidationStatus = tostring(customDimensions.validationStatus)\n| summarize\n    ValidationRuns = count(),\n    TotalUpdatedRecords = sum(UpdatedRecords)\n    by ValidationStatus\n| order by ValidationStatus asc\n",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "ControlType",
+                                                                             "value":  "FrameControlChart",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "SpecificChart",
+                                                                             "value":  "StackedColumn",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartTitle",
+                                                                             "value":  "Log Analytics",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "PartSubTitle",
+                                                                             "value":  "func-final-nhl-dm",
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "Dimensions",
+                                                                             "value":  {
+                                                                                           "xAxis":  {
+                                                                                                         "name":  "ValidationStatus",
+                                                                                                         "type":  "string"
+                                                                                                     },
+                                                                                           "yAxis":  [
+                                                                                                         {
+                                                                                                             "name":  "ValidationRuns",
+                                                                                                             "type":  "long"
+                                                                                                         },
+                                                                                                         {
+                                                                                                             "name":  "TotalUpdatedRecords",
+                                                                                                             "type":  "long"
+                                                                                                         }
+                                                                                                     ],
+                                                                                           "splitBy":  [
+
+                                                                                                       ],
+                                                                                           "aggregation":  "Sum"
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "LegendOptions",
+                                                                             "value":  {
+                                                                                           "isEnabled":  true,
+                                                                                           "position":  "Bottom"
+                                                                                       },
+                                                                             "isOptional":  true
+                                                                         },
+                                                                         {
+                                                                             "name":  "IsQueryContainTimeRange",
+                                                                             "value":  true,
+                                                                             "isOptional":  true
+                                                                         }
+                                                                     ],
+                                                          "type":  "Extension/Microsoft_OperationsManagementSuite_Workspace/PartType/LogsDashboardPart",
+                                                          "settings":  {
+                                                                           "content":  {
+                                                                                           "Query":  "customEvents\n| where timestamp \u003e ago(7d)\n| where name == \"ValidationTriggered\"\n| extend UpdatedRecords = toint(customDimensions.updatedCount)\n| extend ValidationStatus = tostring(customDimensions.validationStatus)\n| summarize\n    ValidationRuns = count(),\n    TotalUpdatedRecords = sum(UpdatedRecords)\n    by ValidationStatus\n| order by ValidationStatus asc\n",
+                                                                                           "PartTitle":  "Custom KQL - Batch Validation Statistics"
+                                                                                       }
+                                                                       }
+                                                      }
+                                     }
+                                 ]
+                   }
+               ],
+    "metadata":  {
+                     "model":  {
+                                   "timeRange":  {
+                                                     "value":  {
+                                                                   "relative":  {
+                                                                                    "duration":  24,
+                                                                                    "timeUnit":  1
+                                                                                }
+                                                               },
+                                                     "type":  "MsPortalFx.Composition.Configuration.ValueTypes.TimeRange"
+                                                 },
+                                   "filterLocale":  {
+                                                        "value":  "en-us"
+                                                    },
+                                   "filters":  {
+                                                   "value":  {
+                                                                 "MsPortalFx_TimeRange":  {
+                                                                                              "model":  {
+                                                                                                            "format":  "utc",
+                                                                                                            "granularity":  "auto",
+                                                                                                            "relative":  "7d"
+                                                                                                        },
+                                                                                              "displayCache":  {
+                                                                                                                   "name":  "UTC Time",
+                                                                                                                   "value":  "Past 7 days"
+                                                                                                               },
+                                                                                              "filteredPartIds":  [
+                                                                                                                      "StartboardPart-MonitorChartPart-93e2ac39-0f6b-4d34-b16c-c448f6602804",
+                                                                                                                      "StartboardPart-MonitorChartPart-93e2ac39-0f6b-4d34-b16c-c448f6602806",
+                                                                                                                      "StartboardPart-LogsDashboardPart-93e2ac39-0f6b-4d34-b16c-c448f6602808",
+                                                                                                                      "StartboardPart-MonitorChartPart-93e2ac39-0f6b-4d34-b16c-c448f660280a",
+                                                                                                                      "StartboardPart-MonitorChartPart-93e2ac39-0f6b-4d34-b16c-c448f660280c",
+                                                                                                                      "StartboardPart-MonitorChartPart-93e2ac39-0f6b-4d34-b16c-c448f660280e",
+                                                                                                                      "StartboardPart-MonitorChartPart-93e2ac39-0f6b-4d34-b16c-c448f6602810",
+                                                                                                                      "StartboardPart-LogsDashboardPart-93e2ac39-0f6b-4d34-b16c-c448f6602812",
+                                                                                                                      "StartboardPart-LogsDashboardPart-93e2ac39-0f6b-4d34-b16c-c448f6602814",
+                                                                                                                      "StartboardPart-LogsDashboardPart-93e2ac39-0f6b-4d34-b16c-c448f6602816",
+                                                                                                                      "StartboardPart-LogsDashboardPart-93e2ac39-0f6b-4d34-b16c-c448f6602818",
+                                                                                                                      "StartboardPart-LogsDashboardPart-93e2ac39-0f6b-4d34-b16c-c448f660281a",
+                                                                                                                      "StartboardPart-LogsDashboardPart-93e2ac39-0f6b-4d34-b16c-c448f660281c",
+                                                                                                                      "StartboardPart-MonitorChartPart-93e2ac39-0f6b-4d34-b16c-c448f660281e",
+                                                                                                                      "StartboardPart-LogsDashboardPart-93e2ac39-0f6b-4d34-b16c-c448f6602820"
+                                                                                                                  ]
+                                                                                          }
+                                                             }
+                                               }
+                               }
+                 }
+}
